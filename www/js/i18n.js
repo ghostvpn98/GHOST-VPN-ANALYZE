@@ -1,0 +1,4 @@
+export const STRINGS = {
+  fa: { title:"بررسی ساده ساب VPN", subtitle:"لینک ساب را بچسبانید.", paste:"چسباندن", placeholder:"لینک ساب یا کانفیگ...", run:"شروع بررسی", scoreLabel:"امتیاز کلی", dnsCard:"امنیت و DNS", netCard:"دکل و تانل", ipCard:"نوع IP و سرورها", detailsTitle:"جزئیات فنی", copyAi:"کپی برای AI", copied:"کپی شد!", noNodes:"کانفیگ معتبری پیدا نشد.", statusGood:"عالی", statusWarn:"متوسط", statusBad:"پرریسک" },
+  en: { title:"VPN Sub Analyzer", subtitle:"Paste a subscription link.", paste:"Paste", placeholder:"Paste subscription or configs...", run:"Run Check", scoreLabel:"Overall Score", dnsCard:"Safety & DNS", netCard:"ISP & Tunnel", ipCard:"IP & Servers", detailsTitle:"Technical Details", copyAi:"Copy AI Prompt", copied:"Copied!", noNodes:"No valid configs found.", statusGood:"Good", statusWarn:"Fair", statusBad:"High Risk" }
+};
